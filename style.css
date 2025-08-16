@@ -1,0 +1,254 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-size: 17px;
+
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.2);
+    background-color: rgba(12, 32, 31, 0.952);
+    height: 70px;
+    width: 100%;
+    display: inline-block;
+}
+
+.navbar-toggler {
+    color: white;
+    background-color: rgb(243, 237, 237);
+    padding: 8px;
+    border-radius: 20px;
+}
+
+.navbar-brand {
+    margin-left: 20px;
+    color: rgb(166, 255, 0);
+    font-weight: bold;
+    font-size: 30px;
+    word-spacing: 4px;
+}
+
+.nav-item a {
+    margin-left: 23px;
+    color: red;
+    font-weight: bold;
+}
+
+.nav-item a:hover {
+    color: white;
+    font-weight: bold;
+    text-decoration-line: underline;
+    text-decoration-thickness: 3px;
+    display: block;
+}
+
+.photo img {
+    width: 45%;
+    height: 400px;
+    margin: 50px;
+    margin-top: 70px;
+    float: left;
+    margin-left: 50px;
+    border-radius: 30px;
+}
+
+.word {
+    color: white;
+    position: absolute;
+    top: 130px;
+    display: inline-block;
+    padding: 30px;
+    margin-left: 20px;
+}
+
+.word p {
+    margin-top: 30px;
+    margin-right: 40px;
+    margin-bottom: 30px;
+}
+
+.word a button {
+    padding: 10px;
+    width: 200px;
+    border: none;
+    border-radius: 20px;
+    font-size: 23px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    margin-left: 160px;
+    background-color: red;
+}
+
+@media only screen and (max-width: 768px) {
+  .photo img {
+    width: 90%;           /* Make the image full-width for mobile */
+    height: auto;         /* Adjust height automatically */
+    margin: 20px auto;    /* Center image with vertical spacing */
+    float: none;          /* Disable float for proper stacking */
+    display: block;       /* Ensure it's centered */
+  }
+
+  .word {
+    position: static;     /* Remove absolute positioning */
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .word p {
+    margin: 20px 0;
+  }
+
+  .word a button {
+    width: 90%;           /* Make button full width */
+    margin: 20px auto;    /* Center the button */
+    font-size: 18px;      /* Slightly smaller font for small screens */
+    display: block;
+  }
+}
+
+
+.card {
+    height: 440px;
+    margin-top: 100px;
+    width: 330px;
+    text-align: center;
+    margin: 23px;
+    box-shadow: 3px 0px 10px rgb(122, 121, 121);
+}
+
+.card img {
+    margin-top: 3px;
+    width: 100%;
+    border-radius: 20x;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.game {
+    height: 250px;
+    width: 250px;
+    float: left;
+    border-radius: 12px;
+    position: relative;
+    margin: 15px;
+    margin-bottom: 20px;
+
+}
+
+.game img {
+    height: 100%;
+    width: 250px;
+    border-radius: 12px;
+    position: absolute;
+    margin-left: -10px;
+    margin: 0px;
+    padding: auto;
+}
+
+.boxes {
+    height: 300px;
+    width: 330px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.39);
+    background-color: white;
+    float: left;
+    color: rgb(25, 27, 27);
+    margin-top: 30px;
+}
+
+.boxes i {
+    font-size: 57px;
+    margin-top: 20px;
+    position: relative;
+    top: 10px;
+    margin-bottom: 50px;
+    color: rgb(238, 95, 0);
+}
+
+.boxes:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+    background: var(--secondary);
+    color: white;
+    padding: 70px 0 30px;
+}
+
+.footer-title {
+    position: relative;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background: var(--primary);
+    bottom: -10px;
+    left: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+    padding-left: 5px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    transform: translateY(-5px);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    margin-top: 50px;
+    text-align: center;
+    color: #aaa;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
